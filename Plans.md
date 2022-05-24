@@ -15,20 +15,6 @@
 
 - Perhaps more Sqwad nations?
 
-===KNOWN ISSUES===
-- Bugs
-	- new Sqwad category for diplomatic actions won't get localized correctly
-- Balancing
-	- Server Members are very hesitant to go to war, very lazy
-	- A lot of countries never pass the requirements for the "Assemble an Army" mission
-	
-//- Balancing		#all of this is no longer applicable with Sqwad Server update
-//	- Frick gets eaten consistantly
-//	- Wumpland strong
-//	- Armorica's traditions are bad?
-//	- Rossopotamia gets eaten by Armorica consistantly
-//	- Canananada has consistant long term stability issues
-
 ===MUSIC===
 - perhaps let each person add a song?
 - problem: not all songs would match very well with EU4
