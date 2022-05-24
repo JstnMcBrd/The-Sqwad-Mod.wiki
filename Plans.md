@@ -1,4 +1,4 @@
-===PLANS FOR NEXT UPDATE===
+# PLANS FOR NEXT UPDATE
 - make MacThuggo a republic of sorts?
 
 - maybe remove server features
@@ -7,7 +7,7 @@
 
 ***
 
-===FUTURE PLANS===
+# FUTURE PLANS
 - Custom Music
 - Sqwad Governments
 - Religion
@@ -19,7 +19,7 @@
 
 ***
 
-===MUSIC===
+# MUSIC
 - perhaps let each person add a song?
 - problem: not all songs would match very well with EU4
 - problem: some may choose inappropriate songs
@@ -28,12 +28,12 @@
 
 ***
 
-==SQWAD GOVERNMENTS==
+# SQWAD GOVERNMENTS
 - problem: don't understand how to customize gov'ts anymore, needs research
 	
 ***
 
-===RELIGION===
+# RELIGION
 - should Tersia and MacThuggo be Protestant?
 	- if so, I don't want to edit each province file to add Protestantism
 	- all Catholic provinces would give them 0% religious unity
@@ -41,27 +41,39 @@
 	
 ***
 
-===SQWAD DECISIONS==
-//- Create a New Server
-	- this decision would have to be created after the Desmond nation is added and all Sqwad nations are added as custom tributaries
-	//- available when development and prestige is higher than current server admin
-	//- removes custom tributary statis
-	//- gives CB to old server admin
-	//- sends event to all other Sqwad nations to decide whether to
-		#- join the new server and stay in their old one	#impossible
-		#	- get added as a custom tributary for the new server admin as stays as a custom tributary for the other
-		#	- small + relations for both server admins
-	//	- join the new server and leave their old one
-	//		- get added as a custom tributary for the new server admin and removed as a custom tributary for the old server admin
-	//		- big + relations for new server admin
-	//		- big - relations for old server admin and gives a CB
-	//	- don't join the new server
-	//		- big - relations for new server admin
-	//		- big + relations for old server admin
+# SQWAD DECISIONS
+- _Create a New Server_
+	- _this decision would have to be created after the Desmond nation is added and all Sqwad nations are added as custom tributaries_
+	- _available when development and prestige is higher than current server admin_
+	- _removes custom tributary statis_
+	- _gives CB to old server admin_
+	- _sends event to all other Sqwad nations to decide whether to_
+		- _join the new server and stay in their old one	#impossible_
+			- _get added as a custom tributary for the new server admin as stays as a custom tributary for the other_
+			- _small + relations for both server admins_
+		- _join the new server and leave their old one_
+			- _get added as a custom tributary for the new server admin and removed as a custom tributary for the old server admin_
+			- _big + relations for new server admin_
+			- _big - relations for old server admin and gives a CB_
+		- _don't join the new server_
+			- _big - relations for new server admin_
+			- _big + relations for old server admin_
+
+***
+
+# CUSTOM SUBJECT TYPE
+- _create a new subject type called "server member" that copies from tributary_
+- _overlord called "server admin"_
+- _"server members" can have multiple overlords	#impossible_
+- _forceable by war_
+- _gives tribute and #prestige# to overlord	#prestige impossible_
+- _have all Sqwad nations start as "server member"s of Desmond, if he exists_
+- _make is so only Sqwad nations can participate in this subject type (is_sqwad_nation_trigger = yes)_
+- _add diplomatic actions to request to "join server"_
 
 ***
 		
-===SQWAD EVENTS===
+# SQWAD EVENTS
 - 'Sqwad Diplomacy' Event
 	- erases all alliances/rivalries between the Sqwad nations
 	- reduces all opinions between Sqwad nations to -200
@@ -81,19 +93,7 @@
 
 ***
 
-===CUSTOM SUBJECT TYPE===
-//- create a new subject type called "server member" that copies from tributary
-//- overlord called "server admin"
-#- "server members" can have multiple overlords	#impossible
-//- forceable by war
-//- gives tribute and #prestige# to overlord	#prestige impossible
-- have all Sqwad nations start as "server member"s of Desmond, if he exists
-//- make is so only Sqwad nations can participate in this subject type (is_sqwad_nation_trigger = yes)
-//- add diplomatic actions to request to "join server"
-
-***
-
-===MORE SQWAD NATIONS===
+# MORE SQWAD NATIONS
 - Desmond
 	- ask Desmond, if you had a country what would you name it?
 - Nico
