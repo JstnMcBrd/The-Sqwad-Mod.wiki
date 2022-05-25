@@ -16,4 +16,5 @@ The formatting will look poor because it's formatted for Steam's markdown langua
 [*]Tweaked MacThuggo's national ideas
 [*]Removed Sqwad Servers feature entirely
 [*]Tweaked and bugfixed missions
+[*]Tweaked A0W's and J0M's national ideas
 [/list]
