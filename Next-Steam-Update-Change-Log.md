@@ -17,4 +17,5 @@ The formatting will look poor because it's formatted for Steam's markdown langua
 [*]Removed Sqwad Servers feature entirely
 [*]Tweaked and bugfixed missions
 [*]Tweaked A0W's and J0M's national ideas
+[*]Added a Pos Republic government reform for M0P (just a copy of Dutch Republic for now)
 [/list]
