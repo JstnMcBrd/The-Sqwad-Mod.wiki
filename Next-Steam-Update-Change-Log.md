@@ -15,4 +15,5 @@ The formatting will look poor because it's formatted for Steam's markdown langua
 [*]Fixed bug where Sqwad nations weren't counted as end tags
 [*]Tweaked MacThuggo's national ideas
 [*]Removed Sqwad Servers feature entirely
+[*]Tweaked and bugfixed missions
 [/list]
