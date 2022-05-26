@@ -5,15 +5,14 @@ The formatting will look poor because it's formatted for Steam's markdown langua
 [list]
 [*]Gave province 1983 (Lolland) a dynamic province name if Tersia owns it: "LOL-land"
 [*]Updated loading tip quotes to May 23rd, 2022
+[*]Fixed some mistakes in the loading tip quotes
 [*]Made the start date November 10, 1444 to increase province history compatibility
 [*]Fixed a bug where province 4700 removed a core for D0E when the owner was A0W
-[*]Fixed server_member subject type errors
 [*]Removed is_sqwad_nation_trigger and replaced it with sqwad_nation_flag to fix weird errors
 [*]Fixed history bugs with France's and Orleans' capitals
 [*]Fixed errors with wargoals from new updates
 [*]Fixed warnings from lack of leader names for several countries
 [*]Fixed bug where Sqwad nations weren't counted as end tags
-[*]Tweaked MacThuggo's national ideas
 [*]Removed Sqwad Servers feature entirely
 [*]Tweaked and bugfixed missions
 [*]Tweaked A0W's and J0M's national ideas
