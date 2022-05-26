@@ -1,10 +1,6 @@
 # PLANS FOR NEXT UPDATE
 - make MacThuggo a republic of sorts?
 
-- maybe remove server features
-
-- remove the "at least 1 general" requirement from "Build a Mighty Army" missions
-
 ***
 
 # FUTURE PLANS
