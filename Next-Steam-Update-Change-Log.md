@@ -19,4 +19,5 @@ The formatting will look poor because it's formatted for Steam's markdown langua
 [*]Tweaked A0W's and J0M's national ideas
 [*]Added a Pos Republic government reform for M0P (just a copy of Dutch Republic for now)
 [*]Added the JustCorp logo to the new Paradox Tinto logo
+[*]Made "The Sqwad Mod" menu title silver instead of black
 [/list]
