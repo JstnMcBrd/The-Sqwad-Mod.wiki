@@ -10,4 +10,5 @@ The formatting will look poor because it's formatted for Steam's markdown langua
 [*]Shifted J0B slightly east
 [*]Fixed bug in J0B mission tree
 [*]Added a Thuggin Republic government reform for J0M
+[*]Lowered the requirements for the first mission for each nation
 [/list]
