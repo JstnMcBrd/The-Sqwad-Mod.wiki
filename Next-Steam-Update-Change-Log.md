@@ -8,5 +8,6 @@ The formatting will look poor because it's formatted for Steam's markdown langua
 [*]Added historical friendships
 [*]Moved D0E from Sweden to Poland
 [*]Shifted J0B slightly east
+[*]Fixed bug in J0B mission tree
 [*]Added a Thuggin Republic government reform for J0M
 [/list]
